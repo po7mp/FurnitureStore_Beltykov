@@ -25,7 +25,11 @@ namespace FurnitureStore_Beltyukov.Pages
         public Main()
         {
             InitializeComponent();
-            items.Add(new Item("Шкаф", 20000, "dwadwdaw.jpg"));
+            items.Add(new Item("Шкаф", 20000, "shkaf.png"));
+            items.Add(new Item("Диван", 35000, "divan.png"));
+            items.Add(new Item("Стол", 12000, "stol.jpg"));
+            items.Add(new Item("Кресло", 15000, "kreslo.jpg"));
+            items.Add(new Item("Кровать", 28000, "krovat.jpg"));
             LoadItems();
         }
         public void LoadItems()
