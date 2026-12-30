@@ -34,7 +34,7 @@ namespace FurnitureStore_Beltyukov.Pages
 
             foreach (Item item in items)
             {
-                parent.Children.Add(new Elements.Item(items));
+                parent.Children.Add(new Elements.Item(item));
             }
         }
     }
